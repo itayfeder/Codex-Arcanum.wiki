@@ -7,4 +7,4 @@
 
 ## Other Additions
 - ### [**New Jokers**](https://github.com/itayfeder/Codex-Arcanum/wiki/New-Jokers)
-
+- ### [**New Vouchers**](https://github.com/itayfeder/Codex-Arcanum/wiki/New-Vouchers)
