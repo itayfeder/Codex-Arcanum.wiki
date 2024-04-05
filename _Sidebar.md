@@ -2,6 +2,6 @@
 
 ## Alchemicals
 
-- ### [What Are Alchemical Cards?](https://github.com/itayfeder/Codex-Arcanum/wiki/Alchemical-Cards)
-- ### [List of Alchemical Cards](https://github.com/itayfeder/Codex-Arcanum/wiki/List-of-Alchemical-Cards)
+- [**What Are Alchemical Cards?**](https://github.com/itayfeder/Codex-Arcanum/wiki/Alchemical-Cards)
+- [**List of Alchemical Cards**](https://github.com/itayfeder/Codex-Arcanum/wiki/List-of-Alchemical-Cards)
 
