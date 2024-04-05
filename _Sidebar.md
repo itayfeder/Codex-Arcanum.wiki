@@ -1,1 +1,1 @@
-- [Home](https://github.com/itayfeder/Codex-Arcanum/wiki)
+- [## Home](https://github.com/itayfeder/Codex-Arcanum/wiki)
