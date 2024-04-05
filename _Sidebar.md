@@ -6,3 +6,5 @@
 - ### [**List of Alchemical Cards**](https://github.com/itayfeder/Codex-Arcanum/wiki/List-of-Alchemical-Cards)
 
 ## Other Additions
+- ### [**New Jokers**](https://github.com/itayfeder/Codex-Arcanum/wiki/New-Jokers)
+
